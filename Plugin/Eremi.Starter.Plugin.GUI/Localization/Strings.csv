@@ -1,0 +1,51 @@
+key;en;de
+PluginStarter_Settings_Group_Title;Plugin Starter;Plugin-Starter
+PluginStarter_Settings_Page_Title;Plugin Starter;Plugin-Starter
+PluginStarter_Tool_Home;Plugin Starter;Plugin-Starter
+PluginStarter_Dashboard_Characters_Title;Character count;Zeichenanzahl
+PluginStarter_Dashboard_Characters_Subtitle;saved text;gespeicherter Text
+PluginStarter_Dashboard_Open;Open Plugin Starter;Plugin-Starter öffnen
+PluginStarter_Tool_InputLabel;Text value;Textwert
+PluginStarter_Tool_InputWatermark;Enter text...;Text eingeben...
+PluginStarter_Tool_Reload;Reload;Neu laden
+PluginStarter_Tool_Save;Save;Speichern
+PluginStarter_Tool_StatusLoaded;Loaded;Geladen
+PluginStarter_Tool_StatusSaved;Saved;Gespeichert
+PluginStarter_Tool_StatusChanged;Not saved yet;Noch nicht gespeichert
+PluginStarter_Tool_Status;Status;Status
+PluginStarter_Tool_Characters;Characters;Zeichen
+PluginStarter_Tool_Words;Words;Wörter
+PluginStarter_Tool_HowTitle;How it works;So funktioniert es
+PluginStarter_Tool_StorageTitle;Database;Datenbank
+PluginStarter_Tool_StorageText;Saved in the plugin's own table, separately for each workspace.;Gespeichert in der eigenen Tabelle des Plugins, für jeden Workspace getrennt.
+PluginStarter_Tool_DashboardTitle;Dashboard;Dashboard
+PluginStarter_Tool_DashboardText;The tile shows the character count and follows while you type.;Die Kachel zeigt die Zeichenanzahl und zählt beim Tippen mit.
+PluginStarter_Tool_ConflictTitle;Working together;Zusammenarbeit
+PluginStarter_Tool_ConflictText;If someone else saved in the meantime, Eremi asks before anything is lost.;Hat inzwischen jemand anderes gespeichert, fragt Eremi nach, bevor etwas verloren geht.
+PluginStarter_Settings_Page_Description;Example of a settings page of your own.;Beispiel für eine eigene Einstellungsseite.
+PluginStarter_Settings_Parts_Title;What is inside;Was enthalten ist
+PluginStarter_Settings_Gui_Label;Interface;Oberfläche
+PluginStarter_Settings_Gui_Text;The tool page, this settings page, the dashboard tile and all texts.;Die Werkzeugseite, diese Einstellungsseite, die Dashboard-Kachel und alle Texte.
+PluginStarter_Settings_Dto_Label;Contract;Vertrag
+PluginStarter_Settings_Dto_Text;The requests and data both halves share.;Die Anfragen und Daten, die beide Hälften gemeinsam nutzen.
+PluginStarter_Settings_Api_Label;Backend;Backend
+PluginStarter_Settings_Api_Text;Operations, permissions and the database table. Runs on the device or on the server.;Operationen, Berechtigungen und die Datenbanktabelle. Läuft auf dem Gerät oder auf dem Server.
+PluginStarter_Settings_Commands_Title;Commands;Befehle
+PluginStarter_Settings_Run_Label;Start Eremi with the plugin;Eremi mit dem Plugin starten
+PluginStarter_Settings_Package_Label;Build the package to install;Paket zum Installieren bauen
+PluginStarter_Settings_Managed_Title;Example settings;Beispiel-Einstellungen
+PluginStarter_Settings_Managed_Subtitle;Everyone picks their own value. In a team, an administrator can set one for all with the shield.;Jeder wählt seinen eigenen Wert. Im Team kann ein Administrator über das Schild einen Wert für alle festlegen.
+PluginStarter_Setting_Category;Plugin Starter;Plugin-Starter
+Starter_Setting_DemoFlag_Label;Demo flag;Demo-Schalter
+Starter_Setting_DemoMode_Label;Demo mode;Demo-Modus
+Starter_Setting_DemoMode_Eco;Eco;Sparsam
+Starter_Setting_DemoMode_Balanced;Balanced;Ausgewogen
+Starter_Setting_DemoMode_Turbo;Turbo;Turbo
+PluginStarter_Permission_ToolRead;View the starter tool;Starter-Werkzeug ansehen
+PluginStarter_Permission_ToolRead_Description;See the data of the starter tool.;Daten des Starter-Werkzeugs sehen.
+PluginStarter_Permission_ToolWrite;Edit the starter tool;Starter-Werkzeug bearbeiten
+PluginStarter_Permission_ToolWrite_Description;Change the data of the starter tool.;Daten des Starter-Werkzeugs ändern.
+PluginStarter_Permission_SettingsManage;Manage starter settings;Starter-Einstellungen verwalten
+PluginStarter_Permission_SettingsManage_Description;Set the starter settings for everybody.;Starter-Einstellungen für alle festlegen.
+PluginStarter_Group_Staff;Staff;Mitarbeiter
+PluginStarter_Group_Staff_Description;What everybody in the workspace may do.;Was alle im Workspace dürfen.

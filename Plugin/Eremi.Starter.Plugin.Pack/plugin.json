@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "guid": "b7e4d2a1-8c3f-4e6b-9a05-1d2c3e4f5a6b",
+  "pluginName": "Plugin Starter",
+  "version": "1.0.0",
+  "folderName": "plugin-starter",
+  "pluginId": "plugin-starter",
+  "ids": ["plugin-starter"],
+  "connectors": {
+    "uses": [],
+    "provides": []
+  }
+}

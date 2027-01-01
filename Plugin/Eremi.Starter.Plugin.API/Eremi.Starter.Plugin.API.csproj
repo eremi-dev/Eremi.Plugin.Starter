@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <PackageReference Include="Eremi.Plugin.API.Pack" Version="[$(EremiPacksVersion)]" />
+    <!-- EF Core and the Npgsql provider arrive transitively via Eremi.Plugin.API.Pack — no direct
+         reference needed. Only the design-time tooling (dotnet ef) needs its own, purely local one. -->
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.10">
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+      <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Eremi.Starter.Plugin.DTO\Eremi.Starter.Plugin.DTO.csproj" />
+  </ItemGroup>
+</Project>

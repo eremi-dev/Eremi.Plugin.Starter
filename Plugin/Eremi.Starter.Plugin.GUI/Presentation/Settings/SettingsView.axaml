@@ -1,0 +1,56 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:eremi="https://eremi.org/avalonia"
+             x:Class="Eremi.Starter.Plugin.GUI.Presentation.Settings.SettingsView">
+  <!-- A settings page is a stack of sections. Title, subtitle, margin and scroll area come from the host. -->
+  <StackPanel VerticalAlignment="Top"
+              Spacing="{DynamicResource EremiSpacingLarge}">
+    <!-- Admin-overridable managed settings. Each row is a single, self-wiring control: an admin can
+         force/lock it from the shield-key editor while users still set their own preference, with
+         ZERO code-behind. The descriptors are registered on BOTH BackendOptions (API plugin) and
+         FrontendOptions (GUI plugin); the keys are declared in StarterContract. -->
+    <eremi:EremiCard x:Name="ManagedCard">
+      <StackPanel Spacing="{DynamicResource EremiSpacingSmall}">
+        <eremi:EremiManagedSetting Key="plugin.starter.demo-flag" />
+        <eremi:EremiManagedSetting Key="plugin.starter.demo-mode" />
+      </StackPanel>
+    </eremi:EremiCard>
+
+    <!-- SettingRow: the label on the left, any content on the right. -->
+    <eremi:EremiCard x:Name="PartsCard">
+      <StackPanel>
+        <eremi:SettingRow x:Name="GuiRow">
+          <TextBlock x:Name="GuiText"
+                     eremi:SettingRow.FillsValue="True"
+                     eremi:Appearance.Tone="Secondary"
+                     TextWrapping="Wrap" />
+        </eremi:SettingRow>
+        <eremi:SettingRow x:Name="DtoRow">
+          <TextBlock x:Name="DtoText"
+                     eremi:SettingRow.FillsValue="True"
+                     eremi:Appearance.Tone="Secondary"
+                     TextWrapping="Wrap" />
+        </eremi:SettingRow>
+        <eremi:SettingRow x:Name="ApiRow">
+          <TextBlock x:Name="ApiText"
+                     eremi:SettingRow.FillsValue="True"
+                     eremi:Appearance.Tone="Secondary"
+                     TextWrapping="Wrap" />
+        </eremi:SettingRow>
+      </StackPanel>
+    </eremi:EremiCard>
+
+    <eremi:EremiCard x:Name="CommandsCard">
+      <StackPanel>
+        <eremi:SettingRow x:Name="RunRow">
+          <eremi:CodeBlock eremi:SettingRow.FillsValue="True"
+                           Text="dotnet run --project Plugin/Eremi.Starter.Plugin.GUI" />
+        </eremi:SettingRow>
+        <eremi:SettingRow x:Name="PackageRow">
+          <eremi:CodeBlock eremi:SettingRow.FillsValue="True"
+                           Text="dotnet build Plugin/Eremi.Starter.Plugin.Pack/Eremi.Starter.Plugin.Pack.csproj -c Release -t:PackagePlugin" />
+        </eremi:SettingRow>
+      </StackPanel>
+    </eremi:EremiCard>
+  </StackPanel>
+</UserControl>

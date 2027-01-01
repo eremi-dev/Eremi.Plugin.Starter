@@ -1,0 +1,56 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:eremi="https://eremi.org/avalonia"
+             x:Class="Eremi.Starter.Plugin.GUI.Presentation.Tools.ToolView">
+  <!-- A tool page brings its own scroll area and margin. EremiCard.Form="Plain" turns every card below into a section
+       with a dot and a title; the space between them is the only separator. -->
+  <ScrollViewer HorizontalScrollBarVisibility="Disabled">
+    <StackPanel Margin="{DynamicResource EremiCardPadding}"
+                Spacing="{DynamicResource EremiSpacingLarge}"
+                eremi:EremiCard.Form="Plain">
+      <!-- Key figures of the page, live while you type. -->
+      <eremi:MetricStrip MinColumnWidth="160">
+        <eremi:Metric x:Name="CharactersMetric" />
+        <eremi:Metric x:Name="WordsMetric" />
+        <eremi:Metric x:Name="StatusMetric" />
+      </eremi:MetricStrip>
+
+      <eremi:EremiCard x:Name="TextCard">
+        <eremi:EremiCard.HeaderActions>
+          <StackPanel Orientation="Horizontal"
+                      Spacing="{DynamicResource EremiSpacingSmall}">
+            <Button x:Name="ReloadButton"
+                    eremi:Appearance.Fill="Outline" />
+            <Button x:Name="SaveButton"
+                    eremi:Appearance.Role="Primary" />
+          </StackPanel>
+        </eremi:EremiCard.HeaderActions>
+        <TextBox x:Name="ValueTextBox"
+                 eremi:Field.Multiline="True" />
+      </eremi:EremiCard>
+
+      <eremi:EremiCard x:Name="HowCard">
+        <StackPanel>
+          <eremi:SettingRow x:Name="StorageRow">
+            <TextBlock x:Name="StorageText"
+                       eremi:SettingRow.FillsValue="True"
+                       eremi:Appearance.Tone="Secondary"
+                       TextWrapping="Wrap" />
+          </eremi:SettingRow>
+          <eremi:SettingRow x:Name="DashboardRow">
+            <TextBlock x:Name="DashboardText"
+                       eremi:SettingRow.FillsValue="True"
+                       eremi:Appearance.Tone="Secondary"
+                       TextWrapping="Wrap" />
+          </eremi:SettingRow>
+          <eremi:SettingRow x:Name="ConflictRow">
+            <TextBlock x:Name="ConflictText"
+                       eremi:SettingRow.FillsValue="True"
+                       eremi:Appearance.Tone="Secondary"
+                       TextWrapping="Wrap" />
+          </eremi:SettingRow>
+        </StackPanel>
+      </eremi:EremiCard>
+    </StackPanel>
+  </ScrollViewer>
+</UserControl>
